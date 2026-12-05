@@ -84771,3 +84771,26 @@ ts,chain,cycle,legs,dexes,gross_pct,opt_usd,net_usd,executable,win
 2026-12-05T01:24:14.494042+00:00,base,USD+→WETH→USD+,2,aerodrome/alien-base,19.3176,2.0,0.2689,0,0
 2026-12-05T01:26:05.353044+00:00,solana,SOL→FARTCOIN →SOL,2,meteora/raydium,5.593,1.0,-0.9665,0,0
 2026-12-05T01:26:05.353044+00:00,base,WETH→USD+→WETH,2,alien-base/aerodrome,19.3176,1.0,-0.9903,0,0
+2026-12-05T08:59:50.782169+00:00,sui,TURBOS→KW→TURBOS,2,turbos-finance/turbos-finance,14.5578,1.0,-0.9779,0,0
+2026-12-05T08:59:50.782169+00:00,solana,JTO→JUP→RAY→JTO,3,orca/meteora/orca,0.671,1.0,-0.0161,0,0
+2026-12-05T08:59:50.782169+00:00,aptos,APT→USDT→APT,2,liquidswap/liquidswap,237.7692,1.0,0.2088,0,0
+2026-12-05T09:01:40.875400+00:00,sui,TURBOS→KW→TURBOS,2,turbos-finance/turbos-finance,14.5578,1.0,-0.9779,0,0
+2026-12-05T09:01:40.875400+00:00,solana,RAY→JTO→JUP→RAY,3,orca/orca/meteora,0.671,1.0,-0.0852,0,0
+2026-12-05T09:01:40.875400+00:00,aptos,APT→USDT→APT,2,liquidswap/liquidswap,237.7692,1.0,0.2088,0,0
+2026-12-05T09:03:28.689055+00:00,sui,TURBOS→KW→TURBOS,2,turbos-finance/turbos-finance,14.5578,1.0,-0.9779,0,0
+2026-12-05T09:03:28.689055+00:00,solana,JUP→RAY→JTO→JUP,3,meteora/orca/orca,0.671,1.0,-0.0185,0,0
+2026-12-05T09:03:28.689055+00:00,aptos,APT→USDT→APT,2,liquidswap/liquidswap,237.7692,1.0,0.2088,0,0
+2026-12-05T09:05:18.292979+00:00,sui,TURBOS→KW→TURBOS,2,turbos-finance/turbos-finance,14.5578,1.0,-0.9779,0,0
+2026-12-05T09:05:18.292979+00:00,solana,JUP→RAY→JTO→JUP,3,meteora/orca/orca,0.409,1.0,-0.021,0,0
+2026-12-05T09:05:18.292979+00:00,aptos,APT→USDT→APT,2,liquidswap/liquidswap,237.7692,1.0,0.2088,0,0
+2026-12-05T09:07:09.633994+00:00,solana,JUP→RAY→JTO→JUP,3,meteora/orca/orca,0.1102,1.0,-0.024,0,0
+2026-12-05T09:07:09.633994+00:00,aptos,APT→USDT→APT,2,liquidswap/liquidswap,237.7692,1.0,0.2088,0,0
+2026-12-05T09:08:58.250364+00:00,sui,TURBOS→KW→TURBOS,2,turbos-finance/turbos-finance,14.5578,1.0,-0.9779,0,0
+2026-12-05T09:08:58.250364+00:00,solana,JUP→RAY→JTO→JUP,3,meteora/orca/orca,0.1102,1.0,-0.024,0,0
+2026-12-05T09:08:58.250364+00:00,aptos,APT→USDT→APT,2,liquidswap/liquidswap,237.7692,1.0,0.2088,0,0
+2026-12-05T09:10:45.911430+00:00,sui,TURBOS→KW→TURBOS,2,turbos-finance/turbos-finance,14.5578,1.0,-0.9779,0,0
+2026-12-05T09:10:45.911430+00:00,solana,MET→JUP→MET,2,meteora/meteora,1.3608,35.08,0.2279,0,0
+2026-12-05T09:10:45.911430+00:00,aptos,APT→USDT→APT,2,liquidswap/liquidswap,237.7692,1.0,0.2088,0,0
+2026-12-05T09:12:35.470191+00:00,sui,TURBOS→KW→TURBOS,2,turbos-finance/turbos-finance,14.5578,1.0,-0.9779,0,0
+2026-12-05T09:12:35.470191+00:00,solana,MET→JUP→MET,2,meteora/meteora,1.3608,35.08,0.2279,0,0
+2026-12-05T09:12:35.470191+00:00,aptos,APT→USDT→APT,2,liquidswap/liquidswap,237.7692,1.0,0.2088,0,0
