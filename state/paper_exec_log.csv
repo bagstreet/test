@@ -26631,3 +26631,9 @@ t0,chain,token,entry_spread_pct,lo_dex,hi_dex,min_tvl,whale,n_samples,n_pos_afte
 2026-12-10T01:48:17.452743+00:00,base,EURC,0.7353,aero,aero,280216,1,2,0,-1.929,0
 2026-12-10T15:59:46.453986+00:00,solana,JUP,0.6529,orca,meteora,416744,0,5,0,-0.4551,0
 2026-12-10T16:05:06.099029+00:00,solana,RAY,2.5641,raydium,raydium,1145099,1,3,1,1.7154,0
+2026-12-10T16:03:20.000610+00:00,solana,CARDS,3.092,raydium,meteora,378490,1,6,4,1.3436,1
+2026-12-10T16:06:52.256759+00:00,solana,CBBTC,0.4855,orca,pancakeswap,515158,1,4,0,-0.493,0
+2026-12-10T15:59:46.453986+00:00,base,CBBTC,0.4879,uniswap,uniswap,525867,1,8,0,-0.1086,0
+2026-12-10T16:03:20.000610+00:00,base,WETH,0.3035,pancakeswap,aerodrome,433629,1,6,0,-0.9391,0
+2026-12-11T07:53:36.783024+00:00,solana,NVDAX,0.4994,raydium,raydium,326750,0,5,0,-1.2252,0
+2026-12-11T07:53:36.783024+00:00,solana,WBTC,0.7923,meteora,orca,264805,1,7,0,-0.0384,0
