@@ -85410,3 +85410,16 @@ ts,chain,cycle,legs,dexes,gross_pct,opt_usd,net_usd,executable,win
 2026-12-17T19:36:09.184902+00:00,base,RALLY→GROW→USDT→USDC→RALLY,4,uniswap/uniswap/aerodrome/uniswap,21521.3171,35.56,7058.2835,0,0
 2026-12-17T19:37:49.622339+00:00,solana,RAY→SOL→WBTC→RAY,3,raydium/meteora/raydium,185.4333,2449.72,4426.0958,0,0
 2026-12-17T19:37:49.622339+00:00,base,RALLY→GROW→USDT→USDC→RALLY,4,uniswap/uniswap/aerodrome/uniswap,21521.3171,35.56,7058.2835,0,0
+2026-12-17T22:56:23.228151+00:00,solana,$WIF→SOL→$WIF,2,meteora/meteora,202.7159,304.61,567.5295,0,0
+2026-12-17T22:58:07.738945+00:00,solana,$WIF→SOL→$WIF,2,meteora/meteora,202.7159,304.61,567.5295,0,0
+2026-12-17T22:59:52.458989+00:00,solana,$WIF→SOL→$WIF,2,meteora/meteora,202.7159,304.61,567.5295,0,0
+2026-12-17T23:01:38.167125+00:00,solana,$WIF→SOL→$WIF,2,meteora/meteora,202.7159,304.61,567.5295,0,0
+2026-12-17T23:01:38.167125+00:00,base,🌙8→SOL→FBOMB→WSTETH→AERO→🌙8,5,uniswap/aerodrome/aerodrome/pancakeswap/uniswap,6.0477,2.0,0.059,0,0
+2026-12-17T23:03:23.535389+00:00,solana,SOL→$WIF→SOL,2,meteora/meteora,202.7159,2.69,1.9812,0,0
+2026-12-17T23:03:23.535389+00:00,base,🌙8→SOL→FBOMB→WSTETH→AERO→🌙8,5,uniswap/aerodrome/aerodrome/pancakeswap/uniswap,6.0477,2.0,0.059,0,0
+2026-12-17T23:05:07.922123+00:00,solana,$WIF→SOL→$WIF,2,meteora/meteora,202.7159,304.61,567.5295,0,0
+2026-12-17T23:05:07.922123+00:00,base,🌙8→SOL→FBOMB→WSTETH→AERO→🌙8,5,uniswap/aerodrome/aerodrome/pancakeswap/uniswap,6.0477,2.0,0.059,0,0
+2026-12-17T23:06:53.092222+00:00,solana,$WIF→SOL→$WIF,2,meteora/meteora,202.7159,304.61,567.5295,0,0
+2026-12-17T23:06:53.092222+00:00,base,🌙8→SOL→FBOMB→WSTETH→AERO→🌙8,5,uniswap/aerodrome/aerodrome/pancakeswap/uniswap,6.0477,2.0,0.059,0,0
+2026-12-17T23:08:38.051579+00:00,solana,$WIF→SOL→$WIF,2,meteora/meteora,202.7159,304.61,567.5295,0,0
+2026-12-17T23:08:38.051579+00:00,base,AERO→🌙8→SOL→FBOMB→WSTETH→AERO,5,uniswap/uniswap/aerodrome/aerodrome/pancakeswap,6.0477,1.0,-0.0147,0,0
