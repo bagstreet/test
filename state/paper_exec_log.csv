@@ -26820,3 +26820,8 @@ t0,chain,token,entry_spread_pct,lo_dex,hi_dex,min_tvl,whale,n_samples,n_pos_afte
 2026-12-18T14:13:19.261812+00:00,base,WETH,0.4061,uniswap,aerodrome,360772,1,7,0,-1.1555,0
 2026-12-18T14:22:17.201756+00:00,base,ELEVATE,117.6782,uniswap,uniswap,2504853,1,2,0,-0.6612,0
 2026-12-18T18:52:20.488901+00:00,solana,FARTCOIN ,0.5617,orca,raydium,490149,0,4,0,-1.2126,0
+2026-12-18T19:02:31.563845+00:00,solana,JITOSOL,0.6867,meteora,meteora,596854,1,2,1,0.0783,0
+2026-12-18T18:50:38.700960+00:00,base,USDT,131.6717,uniswap,uniswap,330032,0,9,8,129.9582,1
+2026-12-18T18:52:20.488901+00:00,base,AERO,1.2472,aerodrome,aerodrome,322550,1,8,0,-0.0494,0
+2026-12-18T18:52:20.488901+00:00,base,CBBTC,0.6232,uniswap,aerodrome,398858,1,8,0,-0.0327,0
+2026-12-18T18:52:20.488901+00:00,base,WETH,0.3139,pancakeswap,aerodrome,370249,1,8,0,-1.3014,0
