@@ -132035,3 +132035,12 @@ ts,chain,token,disp_pct,z,cheap_dex,rich_dex,min_tvl,whale
 2026-12-19T01:50:04.531149+00:00,base,CBBTC,0.6558,0.48,aerodrome,uniswap,1312935,1
 2026-12-19T01:51:47.634308+00:00,base,AERO,2.2478,1.21,uniswap,aero,260670,1
 2026-12-19T01:51:47.634308+00:00,base,CBBTC,0.6558,0.47,aerodrome,uniswap,1312935,1
+2026-12-19T06:56:38.129116+00:00,base,GULD,6.2533,-21.54,uniswap,uniswap,1800270,1
+2026-12-19T06:56:38.129116+00:00,base,AERO,0.8359,-1.75,aerodrome,aerodrome,462337,1
+2026-12-19T06:58:18.686513+00:00,base,GULD,6.2533,-4.73,uniswap,uniswap,1800231,1
+2026-12-19T06:58:18.686513+00:00,base,AERO,0.8359,-1.65,aerodrome,aerodrome,462337,1
+2026-12-19T06:59:59.069527+00:00,base,AERO,0.8359,-1.57,aerodrome,aerodrome,462337,1
+2026-12-19T07:01:39.640683+00:00,solana,SOL,0.9505,-1.57,meteora,meteora,308374,1
+2026-12-19T07:01:39.640683+00:00,base,WETH,0.3045,0.67,pancakeswap,aerodrome,377870,1
+2026-12-19T07:03:19.821921+00:00,solana,SOL,1.1867,0.37,pumpswap,meteora,691520,1
+2026-12-19T07:05:00.469716+00:00,solana,SOL,1.1867,0.04,pumpswap,meteora,691520,1
