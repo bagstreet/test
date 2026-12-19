@@ -132044,3 +132044,10 @@ ts,chain,token,disp_pct,z,cheap_dex,rich_dex,min_tvl,whale
 2026-12-19T07:01:39.640683+00:00,base,WETH,0.3045,0.67,pancakeswap,aerodrome,377870,1
 2026-12-19T07:03:19.821921+00:00,solana,SOL,1.1867,0.37,pumpswap,meteora,691520,1
 2026-12-19T07:05:00.469716+00:00,solana,SOL,1.1867,0.04,pumpswap,meteora,691520,1
+2026-12-19T12:52:31.386199+00:00,base,CBBTC,0.3422,0.02,pancakeswap,pancakeswap,260794,1
+2026-12-19T12:54:12.613482+00:00,base,CBBTC,0.3818,0.15,pancakeswap,pancakeswap,260794,1
+2026-12-19T12:59:14.745806+00:00,base,AERO,0.4842,-1.32,aero,aerodrome,346111,1
+2026-12-19T13:00:55.567160+00:00,base,AERO,0.4587,-0.48,aero,aero,737570,1
+2026-12-19T13:02:36.339179+00:00,base,AERO,0.4332,-0.47,aero,aerodrome,346046,1
+2026-12-19T13:04:16.809172+00:00,base,WETH,0.5115,3.12,uniswap,aerodrome,377687,1
+2026-12-19T13:04:16.809172+00:00,base,AERO,0.4332,-0.46,aero,aerodrome,346046,1

@@ -26840,3 +26840,7 @@ t0,chain,token,entry_spread_pct,lo_dex,hi_dex,min_tvl,whale,n_samples,n_pos_afte
 2026-12-19T01:41:28.365457+00:00,base,CBBTC,1.0203,uniswap,aero,5414402,1,8,2,0.517,1
 2026-12-19T01:41:28.365457+00:00,base,VVV,0.98,aero,aerodrome,2664744,1,8,2,0.6827,1
 2026-12-19T01:48:20.867288+00:00,base,WETH,0.324,pancakeswap,uniswap,1082165,1,4,0,-1.2835,0
+2026-12-19T07:01:39.640683+00:00,solana,SOL,0.9505,meteora,meteora,308374,1,6,4,0.1078,1
+2026-12-19T06:56:38.129116+00:00,base,GULD,6.2533,uniswap,uniswap,1800270,1,9,8,5.5296,1
+2026-12-19T06:58:18.686513+00:00,base,AERO,0.8359,aerodrome,aerodrome,462337,1,8,0,-0.5044,0
+2026-12-19T07:01:39.640683+00:00,base,WETH,0.3045,pancakeswap,aerodrome,377870,1,6,0,-1.2623,0
