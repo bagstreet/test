@@ -27160,3 +27160,8 @@ t0,chain,token,entry_spread_pct,lo_dex,hi_dex,min_tvl,whale,n_samples,n_pos_afte
 2026-12-26T03:21:20.614155+00:00,base,CBBTC,0.3309,uniswap,uniswap,3070203,1,3,0,-0.3009,0
 2026-12-26T09:49:36.806190+00:00,solana,WBTC,0.625,meteora,orca,319965,0,2,0,-1.7078,0
 2026-12-26T09:47:51.895179+00:00,sui,CETUS,0.5975,cetus,cetus,378585,0,4,0,-0.8855,0
+2026-12-26T09:53:06.763244+00:00,solana,SOL,1.8267,raydium,meteora,690415,1,6,5,0.781,1
+2026-12-26T09:47:51.895179+00:00,base,GIVE,84.653,uniswap,uniswap,2013900,0,9,7,84.1994,1
+2026-12-26T09:47:51.895179+00:00,base,RALLY,22.7981,uniswap,uniswap,2080248,0,9,8,22.0744,1
+2026-12-26T09:49:36.806190+00:00,base,CBBTC,0.5706,aero,uniswap,6069138,1,8,0,-0.4386,0
+2026-12-26T09:49:36.806190+00:00,base,WETH,0.3236,aerodrome,aerodrome,372234,1,8,0,-0.5893,0
