@@ -27347,3 +27347,8 @@ t0,chain,token,entry_spread_pct,lo_dex,hi_dex,min_tvl,whale,n_samples,n_pos_afte
 2027-01-01T04:23:58.626755+00:00,solana,SOL,1.5013,meteora,orca,686675,0,6,2,0.9036,1
 2027-01-01T04:20:15.867713+00:00,base,AERO,0.8149,aero,uniswap,275585,1,8,0,-0.938,0
 2027-01-01T04:20:15.867713+00:00,base,CBBTC,0.5528,uniswap,pancakeswap,2658222,1,8,0,-0.1228,0
+2027-01-01T13:01:45.906476+00:00,solana,LAN,3.6845,orca,orca,24018267,0,8,6,3.1674,1
+2027-01-01T13:05:14.084298+00:00,solana,SOL,200.761,orca,meteora,2191846,1,6,1,199.9869,0
+2027-01-01T13:01:45.906476+00:00,base,WETH,0.305,uniswap,aerodrome,377081,1,8,0,-1.0859,0
+2027-01-01T13:06:58.332661+00:00,base,CBBTC,0.3299,aerodrome,pancakeswap,365684,1,5,0,-1.1625,0
+2027-01-01T20:50:00.402949+00:00,solana,USDC,0.3408,pancakeswap,raydium,461080,0,3,0,-1.1562,0
